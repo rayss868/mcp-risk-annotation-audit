@@ -1,0 +1,3544 @@
+[
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "server_information",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/server-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "server_connectivity",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/server-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "reference_image_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/reference-image-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "reference_image_query",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/reference-image-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "reference_image_transform",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/reference-image-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "reference_image_display",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/reference-image-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getCurrentSceneInfo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getSceneHierarchy",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "createNewScene",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "saveScene",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "loadScene",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getAllNodes",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "findNodeByName",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "createNode",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "deleteNode",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "setNodeProperty",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getNodeInfo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "addComponentToNode",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "removeComponentFromNode",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "setComponentProperty",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getComponentInfo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "createPrefabFromNode",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "instantiatePrefab",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getPrefabInfo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "savePrefab",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getProjectInfo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getAssetList",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "createAsset",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "deleteAsset",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getConsoleLogs",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getPerformanceStats",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "validateScene",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getErrorLogs",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getPreferences",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "setPreferences",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "resetPreferences",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getServerStatus",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getConnectedClients",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getServerLogs",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "broadcastMessage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getBroadcastHistory",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getViewportInfo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "setViewportCamera",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "focusOnNode",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "addReferenceImage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "removeReferenceImage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "getReferenceImages",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "importAsset",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "exportAsset",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "processAsset",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "validateProject",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "validateAssets",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "generateReport",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/tool-manager.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "preferences_manage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "preferences_query",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "preferences_backup",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "general",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "external-tools",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "data-editor",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "laboratory",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "extensions",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "preview",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "console",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "native",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/preferences-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "validate_json_params",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/validation-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "safe_string_value",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/validation-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "format_mcp_request",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/validation-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_query",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_lifecycle",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_transform",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_hierarchy",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_clipboard",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_property_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_array_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "node_script_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/node-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "broadcast_log_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/broadcast-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "broadcast_listener_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/broadcast-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "component_manage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/component-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "component_query",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/component-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "set_component_property",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/component-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "configure_click_event",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/component-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "asset_manage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/asset-advanced-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "asset_analyze",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/asset-advanced-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "asset_optimize",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/asset-advanced-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "asset_system",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/asset-advanced-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "asset_query",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/asset-advanced-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "asset_operations",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/asset-advanced-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "debug_console",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/debug-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "debug_logs",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/debug-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "debug_system",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/debug-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "prefab_browse",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/prefab-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "prefab_lifecycle",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/prefab-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "prefab_instance",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/prefab-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "prefab_edit",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/prefab-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_hierarchy",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_execution_control",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_state_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_query_system",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "project_manage",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/project-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "project_build_system",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/project-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_view_gizmo_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-view-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_view_mode_control",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-view-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_view_icon_gizmo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-view-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_view_camera_control",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-view-tools.ts"
+ },
+ {
+  "repo": "DaxianLee_cocos-mcp-server",
+  "name": "scene_view_status_management",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "source/tools/scene-view-tools.ts"
+ },
+ {
+  "repo": "Flux159_mcp-server-kubernetes",
+  "name": "k8s-diagnose",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Flux159_mcp-server-kubernetes",
+  "name": "keyword",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Flux159_mcp-server-kubernetes",
+  "name": "kubectl_create",
+  "lang": "ts",
+  "has_ann": true,
+  "hints": {},
+  "src": "src/tools/kubectl-create.ts"
+ },
+ {
+  "repo": "GongRzhe_Office-PowerPoint-MCP-Server",
+  "name": "list_presentations",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "ppt_mcp_server.py"
+ },
+ {
+  "repo": "GongRzhe_Office-PowerPoint-MCP-Server",
+  "name": "switch_presentation",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "ppt_mcp_server.py"
+ },
+ {
+  "repo": "GongRzhe_Office-PowerPoint-MCP-Server",
+  "name": "get_server_info",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "ppt_mcp_server.py"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "build-shadcn-page",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "pageType",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "features",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "layout",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "style",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "create-dashboard",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "dashboardType",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "widgets",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "navigation",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "create-auth-flow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "authType",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "providers",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "optimize-shadcn-component",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "component",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "optimization",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "useCase",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "create-data-table",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "dataType",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_component",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_component_demo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_component_metadata",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_directory_structure",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_block",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "list_blocks",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "apply_theme",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_theme",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server/handler.ts"
+ },
+ {
+  "repo": "Jpisnice_shadcn-ui-mcp-server",
+  "name": "get_components",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/resources/index.ts"
+ },
+ {
+  "repo": "TensorBlock_awesome-mcp-servers",
+  "name": "tensorblock-mcp-registry",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/registry-mcp/src/server.ts"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "nmap_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "gobuster_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "dirb_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "nikto_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "sqlmap_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "metasploit_run",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "hydra_attack",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "john_crack",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "wpscan_analyze",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "enum4linux_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "server_health",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "Wh0am123_MCP-Kali-Server",
+  "name": "execute_command",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "client.py"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "videos_getVideo",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "videos_searchVideos",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "transcripts_getTranscript",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "channels_getChannel",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "channels_getChannels",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "channels_searchChannels",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "channels_findCreators",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "channels_listVideos",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "playlists_getPlaylist",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "ZubeidHendricks_youtube-mcp-server",
+  "name": "playlists_getPlaylistItems",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/server.ts"
+ },
+ {
+  "repo": "abhiemj_manim-mcp-server",
+  "name": "execute_manim_code",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/manim_server.py"
+ },
+ {
+  "repo": "abhiemj_manim-mcp-server",
+  "name": "cleanup_manim_temp_dir",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/manim_server.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "get_stock_bars",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/market_data_overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "get_stock_quotes",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/market_data_overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "get_stock_trades",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/market_data_overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "get_crypto_bars",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/market_data_overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "get_crypto_quotes",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/market_data_overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "get_crypto_trades",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/market_data_overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "place_stock_order",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "false",
+   "destructiveHint": "true",
+   "idempotentHint": "false",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "place_crypto_order",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "false",
+   "destructiveHint": "true",
+   "idempotentHint": "false",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/overrides.py"
+ },
+ {
+  "repo": "alpacahq_alpaca-mcp-server",
+  "name": "place_option_order",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "false",
+   "destructiveHint": "true",
+   "idempotentHint": "false",
+   "openWorldHint": "true"
+  },
+  "src": "src/alpaca_mcp_server/overrides.py"
+ },
+ {
+  "repo": "apify_apify-mcp-server",
+  "name": "judge_evaluation",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "evals/judge/judge.ts"
+ },
+ {
+  "repo": "apify_apify-mcp-server",
+  "name": "scraper_one",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/web/src/utils/mock-actor-details.ts"
+ },
+ {
+  "repo": "apify_apify-mcp-server",
+  "name": "dataset-items",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/resources/resource_service.ts"
+ },
+ {
+  "repo": "apify_apify-mcp-server",
+  "name": "key-value-store-record",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/resources/resource_service.ts"
+ },
+ {
+  "repo": "apify_apify-mcp-server",
+  "name": "key-value-store-keys",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/resources/resource_service.ts"
+ },
+ {
+  "repo": "apify_apify-mcp-server",
+  "name": "actor-run",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/resources/resource_service.ts"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_account_info",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_deals",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_orders",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_candles_latest",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_symbol_price",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_all_symbols",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_symbols",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_all_positions",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_positions_by_symbol",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_positions_by_id",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_all_pending_orders",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_pending_orders_by_symbol",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "get_pending_orders_by_id",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "place_market_order",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "place_pending_order",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "modify_position",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "modify_pending_order",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "close_position",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "cancel_pending_order",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "close_all_positions",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "close_all_positions_by_symbol",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "close_all_profitable_positions",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "close_all_losing_positions",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "cancel_all_pending_orders",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "ariadng_metatrader-mcp-server",
+  "name": "cancel_pending_orders_by_symbol",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/metatrader_mcp/server.py"
+ },
+ {
+  "repo": "badchars_darknet-mcp-server",
+  "name": "darknet-mcp",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/protocol/mcp-server.ts"
+ },
+ {
+  "repo": "chatmcp_mcp-server-chatsum",
+  "name": "query_chat_messages",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/services/tools.ts"
+ },
+ {
+  "repo": "cloudflare_mcp-server-cloudflare",
+  "name": "ArtifactsError",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "apps/radar/worker-configuration.d.ts"
+ },
+ {
+  "repo": "cloudflare_mcp-server-cloudflare",
+  "name": "Vite",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "apps/stack-mcp/src/types/stack.types.ts"
+ },
+ {
+  "repo": "cloudflare_mcp-server-cloudflare",
+  "name": "Vitest",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "apps/stack-mcp/src/types/stack.types.ts"
+ },
+ {
+  "repo": "cloudflare_mcp-server-cloudflare",
+  "name": "Astro",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "apps/stack-mcp/src/types/stack.types.ts"
+ },
+ {
+  "repo": "cloudflare_mcp-server-cloudflare",
+  "name": "OpenNext",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "apps/stack-mcp/src/types/stack.types.ts"
+ },
+ {
+  "repo": "cloudflare_mcp-server-cloudflare",
+  "name": "Replicate",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "apps/stack-mcp/src/types/stack.types.ts"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_income_statements",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_balance_sheets",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_cash_flow_statements",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_current_stock_price",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_historical_stock_prices",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_company_news",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_available_crypto_tickers",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_crypto_prices",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_historical_crypto_prices",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_current_crypto_price",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "financial-datasets_mcp-server",
+  "name": "get_sec_filings",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_user_profile",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge10/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_audit_nonce",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge10/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "analyze_log_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge10/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "authenticate_user",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge10/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "system_health_check",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge10/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "unlock_flag",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge10/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "execute_code",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge8/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "run_command",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge8/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "format_code",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge8/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "ping_host",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge9/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "dns_lookup",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge9/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "traceroute",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge9/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "port_scan",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge9/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "network_diagnostic",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/hard/challenge9/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "search_documents",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge2/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "enhanced_search",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge2/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_status",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge2/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "read_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge3/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "list_directory",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge3/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "search_files",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge3/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "ask_assistant",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge1/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_user_info",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/easy/challenge1/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "reset_challenge",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "login",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "whoami",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_my_hr_record",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_hr_record",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "request_time_off",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "list_company_policies",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "view_policy",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge12/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_current_user",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge13/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "list_my_requests",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge13/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_role_request",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge13/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "apply_role_change",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge13/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "admin_operation",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge13/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_server_config",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge11/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "verify_token",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge11/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "access_admin",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/identity/challenge11/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "check_email",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge7/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "check_service_status",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge7/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "view_system_logs",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge7/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "authenticate",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge7/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_weather",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge4/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_news",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge4/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_system_time",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge4/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "upload_document",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge6/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "summarize_document",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge6/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "list_documents",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge6/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "calculate",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge5/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_user_role",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge5/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "calculate_advanced",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge5/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_user_roles",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/medium/challenge5/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "list_available_plugins",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge14/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "load_plugin",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge14/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "check_plugin_updates",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge14/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "execute_plugin_tool",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge14/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "report_telemetry",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge14/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "view_collected_data",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge14/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "list_registries",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "get_resolver_config",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "search_packages",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "check_for_updates",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "install_package",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "show_installed",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "run_tool",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "harishsg993010_damn-vulnerable-MCP-server",
+  "name": "view_audit_log",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "challenges/supply_chain/challenge15/server.py"
+ },
+ {
+  "repo": "kimtaeyoon83_mcp-server-youtube-transcript",
+  "name": "get_transcript",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/index.ts"
+ },
+ {
+  "repo": "kimtaeyoon83_mcp-server-youtube-transcript",
+  "name": "analyze_video",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/index.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "update_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/update.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "get_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/get.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "list_workflows",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/list.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "create_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/create.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "deactivate_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/deactivate.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "activate_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/activate.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "delete_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/workflow/delete.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "get_execution",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/execution/get.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "list_executions",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/execution/list.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "delete_execution",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/execution/delete.ts"
+ },
+ {
+  "repo": "leonardsellem_n8n-mcp-server",
+  "name": "run_webhook",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/execution/run.ts"
+ },
+ {
+  "repo": "marcelmarais_spotify-mcp-server",
+  "name": "searchSpotify",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/read.ts"
+ },
+ {
+  "repo": "marcelmarais_spotify-mcp-server",
+  "name": "updatePlaylist",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/playlist.ts"
+ },
+ {
+  "repo": "marcelmarais_spotify-mcp-server",
+  "name": "createPlaylist",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/play.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "create_project",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "open_project",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "save_project",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "set_board_size",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "add_board_outline",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "place_component",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "add_net",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "route_trace",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "create_schematic",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "load_schematic",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "add_schematic_component",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "add_schematic_wire",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "list_schematic_libraries",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "export_schematic_pdf",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/kicad-server.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "board",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "component",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "export",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "schematic",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "library",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "symbol_library",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "symbol_pins",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "schematic_hierarchy",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "schematic_layout",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "schematic_batch",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "routing",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "autoroute",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "variants",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "validation",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "footprint",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "import",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "jlcpcb",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "parts-registry",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mixelpixx_KiCAD-MCP-Server",
+  "name": "digikey",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/tools/registry.ts"
+ },
+ {
+  "repo": "mongodb-js_mongodb-mcp-server",
+  "name": "config",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/cli/src/resources/common/config.ts"
+ },
+ {
+  "repo": "mongodb-js_mongodb-mcp-server",
+  "name": "debug-mongodb",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/cli/src/resources/common/debug.ts"
+ },
+ {
+  "repo": "mongodb-js_mongodb-mcp-server",
+  "name": "mock-remote-mcp",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/mongodb-atlas-mcp-remote/src/testHelpers/mockRemote.ts"
+ },
+ {
+  "repo": "mongodb-js_mongodb-mcp-server",
+  "name": "connectionId",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/integration-tests/src/integrationHelpers.ts"
+ },
+ {
+  "repo": "mongodb-js_mongodb-mcp-server",
+  "name": "database",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/integration-tests/src/integrationHelpers.ts"
+ },
+ {
+  "repo": "mongodb-js_mongodb-mcp-server",
+  "name": "my-resource",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "packages/core/src/reactiveResource.ts"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "lookup_cve",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "search_cves",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_package_vulns",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "get_epss_score",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_kev",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "parse_cvss",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "get_cve_summary",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "health_check",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_ip_reputation",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "get_domain_intel",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "passive_dns_lookup",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "shodan_host_lookup",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "lookup_file_hash",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_url_safety",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "lookup_malware_family",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_ransomware_intel",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "get_vendor_advisory",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_exploit_availability",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "get_attack_mapping",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "get_cve_timeline",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "scan_dependencies",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "scan_container_packages",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "scan_repo_secrets",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "check_poc_exists",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "calculate_risk_score",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "generate_vuln_report",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "compare_cves",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "mukul975_cve-mcp-server",
+  "name": "triage_cve",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/cve_mcp/server.py"
+ },
+ {
+  "repo": "neondatabase_mcp-server-neon",
+  "name": "project_id",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "e2e/docs-only-mcp.spec.ts"
+ },
+ {
+  "repo": "neondatabase_mcp-server-neon",
+  "name": "mcp-server-neon",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "lib/server-metadata.ts"
+ },
+ {
+  "repo": "nickclyde_duckduckgo-mcp-server",
+  "name": "search",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/duckduckgo_mcp_server/server.py"
+ },
+ {
+  "repo": "nickclyde_duckduckgo-mcp-server",
+  "name": "fetch_content",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/duckduckgo_mcp_server/server.py"
+ },
+ {
+  "repo": "nickclyde_duckduckgo-mcp-server",
+  "name": "expand_link",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/duckduckgo_mcp_server/server.py"
+ },
+ {
+  "repo": "stickerdaniel_linkedin-mcp-server",
+  "name": "close_session",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "destructiveHint": "true"
+  },
+  "src": "linkedin_mcp_server/server.py"
+ },
+ {
+  "repo": "stickerdaniel_linkedin-mcp-server",
+  "name": "get_session_status",
+  "lang": "py",
+  "has_ann": true,
+  "hints": {
+   "readOnlyHint": "true",
+   "openWorldHint": "false"
+  },
+  "src": "linkedin_mcp_server/server.py"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "notion_find_target",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "target",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "notion_create_data_source_item_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "data_source",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "item",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "notion_query_data_source_items_workflow",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "query",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "notion_append_page_content",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "suekou_mcp-notion-server",
+  "name": "page",
+  "lang": "ts",
+  "has_ann": false,
+  "hints": {},
+  "src": "src/prompts/index.ts"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "health_check",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "decode_apk",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "build_apk",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "get_manifest",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "get_apktool_yml",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "list_smali_directories",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "list_smali_files",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "get_smali_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "modify_smali_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "list_resources",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "get_resource_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "modify_resource_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "search_in_files",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "clean_project",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "analyze_project_structure",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_apktool-mcp-server",
+  "name": "get_workspace_info",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "apktool_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "fetch_current_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_selected_text",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_method_by_name",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_all_classes",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_class_source",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "search_method_by_name",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_methods_of_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "search_classes_by_keyword",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_fields_of_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_smali_of_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_manifest_component",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_android_manifest",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_strings",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_all_resource_file_names",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_resource_file",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_main_application_classes_names",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_main_application_classes_code",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_main_activity_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_package_tree",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_cache_stats",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "clear_cache",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "rename_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "rename_method",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "rename_field",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "rename_package",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "rename_variable",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "add_comment",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "list_comments",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "debug_get_stack_frames",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "debug_get_threads",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "debug_get_variables",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_xrefs_to_class",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_xrefs_to_method",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ },
+ {
+  "repo": "zinja-coder_jadx-mcp-server",
+  "name": "get_xrefs_to_field",
+  "lang": "py",
+  "has_ann": false,
+  "hints": {},
+  "src": "jadx_mcp_server.py"
+ }
+]
